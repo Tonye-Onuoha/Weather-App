@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Weather",
+    "slug": "weather",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icons/ios-light.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icons/splash-icon-light.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#75e0f8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "icon": {
+        "light": "./assets/images/icons/ios-light.png",
+        "dark": "./assets/images/icons/ios-dark.png"
+      }
+    },
+    "android": {
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icons/adaptive-icon.png",
+        "backgroundColor": "#75e0f8"
+      },
+      "package": "dev.expo.weather"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e991ba17-ce5b-44db-9cbc-e0cccac742c4"
+      }
+    }
+  }
+}
