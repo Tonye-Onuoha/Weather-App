@@ -1,8 +1,6 @@
 import React from "react";
 import { API_KEY } from "@env";
 
-console.log(API_KEY);
-
 async function getCoordinates(city) {
     const response = await fetch(`https://api.openweathermap.org/geo/1.0/direct?q=${city}&limit=1&appid=${API_KEY}`);
     return await response.json();
